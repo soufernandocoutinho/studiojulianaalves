@@ -18,9 +18,18 @@
 .proof-strip span { font-size: .72rem; }
 .feature-card { padding: 1.4rem; }
 .hours-list > div { align-items: flex-start; }
+.gallery-section.section { padding-block: clamp(1rem, 4svh, 1.5rem); }
+.gallery-section .section-intro { margin-bottom: .65rem; }
+.gallery-section .section-intro .eyebrow { margin-bottom: .4rem; }
+.gallery-section h2 { font-size: clamp(1.65rem, 7vw, 2.1rem); }
+.gallery-note { display: none; }
+.studio-carousel { margin-top: .75rem; }
 
 @media (min-width: 576px) {
   .container { width: min(100% - 2.5rem, 1160px); }
+  .gallery-section.section { padding-block: var(--space-section); }
+  .gallery-note { display: block; }
+  .studio-carousel { margin-top: 2rem; }
   .brand img { width: min(250px, 58vw); }
   .hero-actions { align-items: center; flex-direction: row; }
   .hero-actions .button, .final-cta .button { width: auto; }

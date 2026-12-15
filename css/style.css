@@ -42,7 +42,7 @@ h3 { font-size: 1.3rem; }
 .hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1.2rem; margin-top: 2rem; }
 .microcopy { margin-top: 1.1rem; color: var(--color-muted); font-size: .86rem; }
 .hero-photo { position: relative; max-width: 430px; margin-inline: auto; padding: .7rem; border: 1px solid rgba(255,255,255,.9); border-radius: 28px; background: #fff; box-shadow: var(--shadow-soft); transform: rotate(1.3deg); }
-.hero-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 21px; }
+.hero-photo img { width: 100%; height: clamp(160px, 45vh, 340px); height: clamp(160px, 45svh, 340px); object-fit: cover; object-position: center; border-radius: 21px; }
 .hero-photo figcaption { padding: .8rem .45rem .25rem; color: var(--color-muted); font-size: .85rem; text-align: center; }
 
 .proof-strip { padding-block: 1.25rem; color: #fff; background: var(--color-primary); }
@@ -70,18 +70,20 @@ h3 { font-size: 1.3rem; }
 .gallery-section h2 { color: #fff; }
 .gallery-section .eyebrow { color: #83cfff; }
 .gallery-note { color: rgba(255,255,255,.68); }
-.studio-carousel { max-width: 790px; margin: 2rem auto 0; }
-.carousel-viewport { overflow-x: auto; border-radius: 18px; background: #0c2e4e; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.studio-carousel { position: relative; max-width: 790px; margin: 2rem auto 0; }
+.carousel-viewport { height: clamp(150px, 45vh, 440px); height: clamp(150px, 45svh, 440px); overflow-x: auto; border-radius: 18px; background: #0c2e4e; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
 .carousel-viewport::-webkit-scrollbar { display: none; }
-.carousel-track { display: flex; }
-.carousel-slide { flex: 0 0 100%; min-width: 0; margin: 0; overflow: hidden; border-radius: 18px; scroll-snap-align: start; }
-.carousel-slide img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center; }
-.carousel-navigation { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1rem; }
-.carousel-indicators { position: static; display: flex; gap: .5rem; margin: 0; }
-.carousel-indicators button { width: 10px; height: 10px; padding: 0; border: 0; border-radius: 50%; background: rgba(255,255,255,.42); }
+.carousel-track { display: flex; height: 100%; }
+.carousel-slide { flex: 0 0 100%; min-width: 0; height: 100%; margin: 0; overflow: hidden; border-radius: 18px; scroll-snap-align: start; }
+.carousel-slide img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.carousel-navigation { position: absolute; inset: 0; pointer-events: none; }
+.carousel-indicators { position: absolute; right: auto; bottom: .75rem; left: 50%; display: flex; gap: .5rem; width: max-content; margin: 0; padding: .5rem .7rem; border-radius: 999px; background: rgba(7,31,55,.74); transform: translateX(-50%); pointer-events: auto; }
+.carousel-indicators button { width: 10px; height: 10px; flex: 0 0 10px; padding: 0; border: 0; border-radius: 50%; background: rgba(255,255,255,.58); }
 .carousel-indicators button[aria-current="true"] { background: #fff; transform: scale(1.2); }
-.gallery-arrow { width: 46px; height: 46px; flex: 0 0 46px; border: 1px solid rgba(255,255,255,.4); border-radius: 50%; color: #fff; background: rgba(255,255,255,.08); font-size: 1.2rem; cursor: pointer; }
-.gallery-arrow:hover { background: rgba(255,255,255,.18); }
+.gallery-arrow { position: absolute; top: 50%; width: 46px; height: 46px; border: 1px solid rgba(255,255,255,.6); border-radius: 50%; color: #fff; background: rgba(7,31,55,.72); font-size: 1.2rem; cursor: pointer; transform: translateY(-50%); pointer-events: auto; }
+.gallery-arrow:hover { background: rgba(7,31,55,.92); }
+.gallery-arrow[data-carousel-prev] { left: .75rem; }
+.gallery-arrow[data-carousel-next] { right: .75rem; }
 .gallery-arrow:focus-visible, .carousel-indicators button:focus-visible { outline: 3px solid #83cfff; outline-offset: 3px; }
 
 .audience-section p { color: var(--color-muted); }
