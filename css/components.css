@@ -3,67 +3,22 @@
   min-height: 52px;
   align-items: center;
   justify-content: center;
-  padding: 0.85rem 1.4rem;
-  border: 0;
+  gap: .5rem;
+  padding: .85rem 1.35rem;
+  border: 1px solid var(--color-primary);
   border-radius: 999px;
-  color: white;
+  color: #fff;
   background: var(--color-primary);
-  font-weight: 700;
+  font-weight: 750;
+  line-height: 1.2;
+  text-align: center;
   text-decoration: none;
-  cursor: pointer;
-  transition:
-    transform 0.2s ease,
-    background 0.2s ease;
+  transition: transform .2s ease, background-color .2s ease, box-shadow .2s ease;
 }
-.button:hover {
-  transform: translateY(-2px);
-  background: var(--color-primary-light);
-}
-.button-small {
-  min-height: 42px;
-  padding: 0.6rem 1.1rem;
-  color: white !important;
-  background: var(--color-primary);
-}
-.text-link {
-  color: var(--color-primary);
-  font-weight: 700;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 4px;
-}
-.contact-form {
-  display: grid;
-  gap: 0.65rem;
-  padding: clamp(1.5rem, 4vw, 2.5rem);
-  border-radius: var(--radius-large);
-  color: var(--color-text);
-  background: white;
-  box-shadow: var(--shadow-card);
-}
-.contact-form label {
-  margin-top: 0.5rem;
-  font-size: 0.9rem;
-  font-weight: 700;
-}
-.contact-form input,
-.contact-form textarea {
-  width: 100%;
-  padding: 0.85rem 1rem;
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-small);
-  color: var(--color-text);
-  background: white;
-}
-.contact-form input:focus,
-.contact-form textarea:focus {
-  outline: 3px solid rgba(240, 164, 58, 0.25);
-  border-color: var(--color-accent);
-}
-.contact-form button {
-  margin-top: 0.75rem;
-}
-.form-feedback {
-  margin: 0.4rem 0 0;
-  color: var(--color-muted);
-  font-size: 0.8rem;
-}
+.button:hover { transform: translateY(-2px); color: #fff; background: var(--color-primary-light); box-shadow: 0 10px 24px rgba(9,45,80,.18); }
+.button:focus-visible, .text-link:focus-visible, .nav-link:focus-visible, summary:focus-visible { outline: 3px solid #69baf0; outline-offset: 3px; }
+.button-small { min-height: 43px; padding: .65rem 1.1rem; font-size: .9rem; }
+.button-light { border-color: #fff; color: var(--color-primary); background: #fff; }
+.button-light:hover { border-color: #e9f6ff; color: var(--color-primary); background: #e9f6ff; }
+.text-link { color: var(--color-primary); font-weight: 750; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.text-link:hover { color: var(--color-primary-light); }
