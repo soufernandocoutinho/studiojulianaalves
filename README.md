@@ -1,86 +1,50 @@
-# Modelo de Landing Page
+# Juliana Alves Concept
 
-Repositório-base para iniciar landing pages com estrutura organizada e instruções permanentes para assistentes de programação.
+Landing page do studio de treino personalizado em Ribeirão Preto, construída com HTML semântico, Bootstrap 5.3 via CDN e CSS organizado por responsabilidade.
 
-## O que já vem neste modelo
+## Conteúdo da página
 
-- `AGENTS.md`: instruções para agentes de programação, incluindo Codex.
-- `.github/copilot-instructions.md`: instruções do GitHub Copilot.
-- `PROFISSIONAL_CRIADOR_DE_LANDPAGE_COMPLETO_ATUALIZADO.txt`: manual principal de criação, desenvolvimento e auditoria.
-- `index.html`: página inicial de exemplo.
-- `css/`: folhas de estilo separadas por responsabilidade.
-- `js/`: scripts separados por funcionalidade.
-- `img/`: pastas para imagens.
-- `assets/fonts/`: fontes locais, se necessárias.
+A página apresenta o Juliana Alves Concept e o treinamento personalizado de musculação oferecido no Jardim Anhanguera, em Ribeirão Preto. O conteúdo destaca sessões objetivas de 30 minutos, atendimento agendado, no máximo dois alunos por horário e avaliação física a cada três meses.
 
-## Estrutura
+As seções do HTML seguem esta ordem:
+
+1. **Apresentação:** chamada da campanha, descrição do treino e CTA.
+2. **Diferenciais:** duração das sessões, limite de alunos, acompanhamento, agendamento, avaliação física e ambiente.
+3. **Como começar:** entrar no grupo, tirar dúvidas e agendar.
+4. **Conheça o studio:** carrossel com oito fotos reais e textos alternativos.
+5. **Para quem é:** pessoas que valorizam qualidade, praticidade e atenção profissional.
+6. **Convênios selecionados:** informa que as categorias devem ser consultadas.
+7. **Localização e horários:** endereço no Jardim Anhanguera e horário de funcionamento.
+8. **Perguntas frequentes:** respostas sobre treinos, agendamento, avaliação, convênios, endereço e horários.
+9. **Chamada final e rodapé:** reforçam o próximo passo e repetem informações práticas.
+
+## SEO e recursos incluídos
+
+- `title`, meta description, meta keywords, canonical e metadados Open Graph/Twitter.
+- Dados estruturados `FAQPage` em JSON-LD, correspondentes às perguntas visíveis.
+- Hierarquia semântica de títulos, navegação por âncoras e layout responsivo com Bootstrap.
+- Imagens WebP com dimensões declaradas, texto alternativo e carregamento tardio no carrossel.
+- Pixel da Meta configurado para registrar `PageView`.
+
+O link do grupo de WhatsApp ainda precisa ser configurado: os CTAs relacionados levam à seção final da página, que informa essa pendência. Antes da publicação, confirme também se a URL absoluta de `og:image` corresponde ao caminho público da foto no domínio.
+
+## Estrutura em uso
 
 ```text
-modelo-landing-page/
-├── .github/
-│   └── copilot-instructions.md
-├── AGENTS.md
-├── PROFISSIONAL_CRIADOR_DE_LANDPAGE_COMPLETO_ATUALIZADO.txt
-├── README.md
-├── .gitignore
+.
 ├── index.html
 ├── css/
-│   ├── variables.css
-│   ├── reset.css
-│   ├── style.css
 │   ├── components.css
-│   └── responsive.css
-├── js/
-│   ├── main.js
-│   ├── navigation.js
-│   ├── forms.js
-│   └── whatsapp.js
+│   ├── reset.css
+│   ├── responsive.css
+│   ├── style.css
+│   └── variables.css
 ├── img/
-│   ├── logo/
-│   ├── banners/
-│   ├── icons/
-│   └── backgrounds/
-└── assets/
-    └── fonts/
+│   ├── carrossel/
+│   └── logo/
+└── js/
+    └── main.js
 ```
 
-## Como usar no GitHub
+As fotos e a logo são arquivos locais em WebP. Bootstrap é carregado pelo CDN, portanto a página precisa de conexão à internet para carregar a biblioteca.
 
-1. Crie um repositório chamado `modelo-landing-page`.
-2. Envie todos os arquivos deste pacote para a raiz do repositório.
-3. No GitHub, abra **Settings** do repositório.
-4. Na área **General**, habilite **Template repository**.
-5. Salve a configuração.
-
-Para iniciar uma landing page nova:
-
-1. Abra o repositório modelo no GitHub.
-2. Clique em **Use this template** e depois em **Create a new repository**.
-3. Defina o nome do novo repositório e crie-o.
-4. No VS Code, clone o novo repositório.
-5. Abra a pasta clonada e trabalhe nela com Codex ou GitHub Copilot.
-
-Cada cliente terá seu próprio repositório, independente do modelo e dos demais projetos.
-
-## Como trabalhar com Codex ou Copilot
-
-- O Codex pode usar as instruções da raiz em `AGENTS.md`.
-- O GitHub Copilot pode usar as instruções em `.github/copilot-instructions.md`.
-- Os dois arquivos apontam para o mesmo manual principal.
-- Se atualizar o manual, mantenha as instruções coerentes com ele.
-
-Ao começar um projeto, peça primeiro um diagnóstico do briefing e dos arquivos. Depois autorize a implementação.
-
-## Personalização inicial
-
-Antes de publicar cada landing page, substitua os textos demonstrativos de `index.html`, configure identidade visual, contatos, links, imagens e informações comerciais reais.
-
-O formulário de demonstração não envia dados para servidor. Para receber contatos, conecte-o a um backend ou serviço de formulários apropriado e informe isso na página de privacidade, quando aplicável.
-
-## Executar localmente
-
-Abra `index.html` no navegador ou use a extensão Live Server do VS Code. Não há dependências obrigatórias nem etapa de build neste modelo.
-
-## Segurança
-
-Não versione senhas, tokens, chaves de API, credenciais ou arquivos `.env`. Revise o `.gitignore` antes de adicionar ferramentas ou dependências.

@@ -1,0 +1,32 @@
+# Instruções locais do ambiente de criação
+/AGENTS.md
+/PROFISSIONAL_CRIADOR_DE_LANDPAGE_COMPLETO_ATUALIZADO.txt
+/.agents/
+/.aws/
+/.codex/
+
+# Scripts sem uso na landing page atual
+/js/forms.js
+/js/navigation.js
+/js/whatsapp.js
+
+# Pastas opcionais ainda não utilizadas
+/assets/fonts/
+/img/backgrounds/
+/img/banners/
+/img/icons/
+/img/logo/.gitkeep
+
+# Dependências, saídas e arquivos locais
+/node_modules/
+/dist/
+/build/
+/.cache/
+/coverage/
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+.env
+.env.*
+!.env.example
