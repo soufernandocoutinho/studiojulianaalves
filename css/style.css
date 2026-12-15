@@ -95,7 +95,7 @@ h3 { font-size: 1.3rem; }
 .location-section address { margin-top: 1.5rem; color: var(--color-muted); font-size: 1.08rem; font-style: normal; }
 .location-map { height: clamp(220px, 38vw, 420px); margin-top: clamp(2rem, 5vw, 3.5rem); overflow: hidden; border: 1px solid var(--color-border); border-radius: 18px; background: var(--color-surface-soft); }
 .location-map iframe { display: block; width: 100%; height: 100%; border: 0; }
-.hours-title { margin-bottom: 1rem; }
+.hours-title { margin-top: clamp(2rem, 4vw, 3.25rem); margin-bottom: 1rem; }
 .hours-list { margin: 0; }
 .hours-list > div { display: flex; justify-content: space-between; gap: 1rem; padding: .9rem 0; border-bottom: 1px solid var(--color-border); }
 .hours-list dt { font-weight: 700; }
