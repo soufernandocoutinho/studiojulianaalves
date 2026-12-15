@@ -14,7 +14,7 @@ As seções do HTML seguem esta ordem:
 4. **Conheça o studio:** carrossel com oito fotos reais e textos alternativos.
 5. **Para quem é:** pessoas que valorizam qualidade, praticidade e atenção profissional.
 6. **Convênios selecionados:** informa que as categorias devem ser consultadas.
-7. **Localização e horários:** endereço no Jardim Anhanguera e horário de funcionamento.
+7. **Localização e horários:** endereço no Jardim Anhanguera, horários de funcionamento e mapa interativo do Google Maps.
 8. **Perguntas frequentes:** respostas sobre treinos, agendamento, avaliação, convênios, endereço e horários.
 9. **Chamada final e rodapé:** reforçam o próximo passo e repetem informações práticas.
 
