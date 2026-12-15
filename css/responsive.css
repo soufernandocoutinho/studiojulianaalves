@@ -50,6 +50,9 @@
   .proof-strip li { padding-inline: 1.2rem; }
   .proof-strip strong { font-size: 1.05rem; }
   .proof-strip span { font-size: .79rem; }
+  .studio-carousel { width: min(100%, 44vh); width: min(100%, 44svh); max-width: 448px; }
+  .carousel-viewport { height: min(55vh, 560px); height: min(55svh, 560px); }
+  .carousel-slide img { object-fit: contain; }
 }
 
 @media (prefers-reduced-motion: reduce) {
