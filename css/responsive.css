@@ -1,8 +1,11 @@
 /* Base mobile: amplia o layout nos breakpoints do Bootstrap. */
-.site-header .navbar { min-height: 72px; }
-.main-nav { padding-block: .65rem 1rem; }
-.main-nav .navbar-nav { align-items: stretch !important; gap: .15rem !important; }
-.main-nav .button { margin-top: .45rem; }
+.site-header .navbar { position: relative; min-height: 72px; flex-wrap: wrap; }
+.main-nav { position: absolute; top: 100%; right: 0; left: 0; z-index: 10; display: none; padding: .65rem 1rem 1rem; border: 1px solid var(--color-border); border-radius: 0 0 16px 16px; background: #fff; box-shadow: 0 16px 30px rgba(9,45,80,.12); }
+.main-nav.is-open { display: block; }
+.main-nav .navbar-nav { align-items: stretch; flex-direction: column; gap: .15rem; }
+.main-nav .nav-link { padding: .7rem .65rem; }
+.main-nav .button { width: 100%; margin-top: .45rem; }
+.menu-toggle { margin-left: auto; }
 .brand img { width: min(215px, 56vw); }
 .hero-actions { align-items: stretch; flex-direction: column; }
 .hero-actions .button, .final-cta .button { width: 100%; }
@@ -27,9 +30,11 @@
 
 @media (min-width: 992px) {
   .site-header .navbar { min-height: 82px; }
-  .main-nav { padding-block: 0; }
-  .main-nav .navbar-nav { align-items: center !important; gap: 1rem !important; }
+  .menu-toggle { display: none; }
+  .main-nav { position: static; display: block; width: auto; padding: 0; border: 0; background: transparent; box-shadow: none; }
+  .main-nav .navbar-nav { align-items: center; flex-direction: row; gap: 1rem; }
   .main-nav .button { margin-top: 0; }
+  .main-nav .button { width: auto; }
   .proof-strip li:nth-child(2n) { border-right: 1px solid rgba(255,255,255,.18); }
   .proof-strip li:nth-child(-n+2) { border-bottom: 0; }
   .proof-strip li:last-child { border-right: 0; }

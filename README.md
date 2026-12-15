@@ -43,8 +43,10 @@ O link do grupo de WhatsApp ainda precisa ser configurado: os CTAs relacionados 
 │   ├── carrossel/
 │   └── logo/
 └── js/
-    └── main.js
+    ├── carousel.js
+    ├── main.js
+    └── navigation.js
 ```
 
-As fotos e a logo são arquivos locais em WebP. Bootstrap é carregado pelo CDN, portanto a página precisa de conexão à internet para carregar a biblioteca.
+As fotos e a logo são arquivos locais em WebP. O CSS do Bootstrap é carregado pelo CDN, portanto a página precisa de conexão à internet para carregar os estilos da biblioteca. O menu mobile e o carrossel usam scripts locais.
 

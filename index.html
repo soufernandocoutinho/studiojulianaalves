@@ -31,6 +31,8 @@
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/responsive.css">
   <script src="js/main.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/carousel.js" defer></script>
   <!-- Meta Pixel Code -->
   <script>
     !function(f,b,e,v,n,t,s)
@@ -120,10 +122,10 @@
       <a class="navbar-brand brand" href="#inicio" aria-label="Juliana Alves Concept — início">
         <img src="img/logo/logo-juliana-alves-concept-navbar-fundo-branco.webp" width="1400" height="400" alt="Juliana Alves Concept — Studio de Personal & Estética Avançada">
       </a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Alternar navegação">
-        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+      <button class="navbar-toggler menu-toggle" type="button" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menu">
+        <span class="menu-icon" aria-hidden="true"><span></span></span>
       </button>
-      <div class="collapse navbar-collapse main-nav" id="menu-principal">
+      <div class="main-nav" id="menu-principal">
         <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
           <li class="nav-item"><a class="nav-link" href="#treino-personalizado">Diferenciais</a></li>
           <li class="nav-item"><a class="nav-link" href="#studio-personal-ribeirao-preto">Conheça o studio</a></li>
@@ -227,29 +229,34 @@
           <div class="col-md-8"><p class="eyebrow">Um espaço para treinar com atenção</p><h2 id="studio-title">Conheça o studio de personal em Ribeirão Preto</h2></div>
           <div class="col-md-4 text-md-end"><p class="gallery-note">Deslize para ver o espaço.</p></div>
         </div>
-        <div id="studio-carousel" class="carousel slide studio-carousel" role="region" aria-roledescription="carrossel" aria-label="Fotos do Juliana Alves Concept" data-bs-touch="true" data-bs-interval="false">
-          <div class="carousel-indicators">
-            <button type="button" data-bs-target="#studio-carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Foto 1"></button>
-            <button type="button" data-bs-target="#studio-carousel" data-bs-slide-to="1" aria-label="Foto 2"></button>
-            <button type="button" data-bs-target="#studio-carousel" data-bs-slide-to="2" aria-label="Foto 3"></button>
-            <button type="button" data-bs-target="#studio-carousel" data-bs-slide-to="3" aria-label="Foto 4"></button>
-            <button type="button" data-bs-target="#studio-carousel" data-bs-slide-to="4" aria-label="Foto 5"></button>
-            <button type="button" data-bs-target="#studio-carousel" data-bs-slide-to="5" aria-label="Foto 6"></button>
-            <button type="button" data-bs-target="#studio-carousel" data-bs-slide-to="6" aria-label="Foto 7"></button>
-            <button type="button" data-bs-target="#studio-carousel" data-bs-slide-to="7" aria-label="Foto 8"></button>
+        <div id="studio-carousel" class="studio-carousel" role="region" aria-roledescription="carrossel" aria-label="Fotos do Juliana Alves Concept">
+          <div class="carousel-viewport" tabindex="0" aria-label="Fotos. Use as setas do teclado ou deslize para navegar.">
+            <div class="carousel-track">
+              <figure class="carousel-slide"><img src="img/carrossel/01-fachada-studio-juliana-alves.webp" width="800" height="1000" alt="Fachada do Juliana Alves Concept, studio de personal e estética avançada em Ribeirão Preto." loading="lazy"></figure>
+              <figure class="carousel-slide"><img src="img/carrossel/02-visao-geral-studio.webp" width="800" height="1000" alt="Visão geral do espaço de treinamento personalizado do Juliana Alves Concept." loading="lazy"></figure>
+              <figure class="carousel-slide"><img src="img/carrossel/03-area-musculacao.webp" width="800" height="1000" alt="Área de musculação com equipamentos do studio Juliana Alves Concept." loading="lazy"></figure>
+              <figure class="carousel-slide"><img src="img/carrossel/04-area-cardio.webp" width="800" height="1000" alt="Área de cardio com bicicletas e esteiras do studio." loading="lazy"></figure>
+              <figure class="carousel-slide"><img src="img/carrossel/05-equipamentos-musculacao.webp" width="800" height="1000" alt="Equipamentos de musculação em ambiente de treinamento personalizado." loading="lazy"></figure>
+              <figure class="carousel-slide"><img src="img/carrossel/06-detalhe-bike-air.webp" width="800" height="1000" alt="Detalhe de bicicleta air bike utilizada nos treinos do studio." loading="lazy"></figure>
+              <figure class="carousel-slide"><img src="img/carrossel/07-ambiente-treino-personalizado.webp" width="800" height="1000" alt="Ambiente interno do studio preparado para treino personalizado com poucos alunos por horário." loading="lazy"></figure>
+              <figure class="carousel-slide"><img src="img/carrossel/08-espaco-studio-juliana-alves.webp" width="800" height="1000" alt="Espaço interno do Juliana Alves Concept com equipamentos de musculação e iluminação moderna." loading="lazy"></figure>
+            </div>
           </div>
-          <div class="carousel-inner">
-            <div class="carousel-item active"><img src="img/carrossel/01-fachada-studio-juliana-alves.webp" width="800" height="1000" class="d-block w-100" alt="Fachada do Juliana Alves Concept, studio de personal e estética avançada em Ribeirão Preto." loading="lazy"></div>
-            <div class="carousel-item"><img src="img/carrossel/02-visao-geral-studio.webp" width="800" height="1000" class="d-block w-100" alt="Visão geral do espaço de treinamento personalizado do Juliana Alves Concept." loading="lazy"></div>
-            <div class="carousel-item"><img src="img/carrossel/03-area-musculacao.webp" width="800" height="1000" class="d-block w-100" alt="Área de musculação com equipamentos do studio Juliana Alves Concept." loading="lazy"></div>
-            <div class="carousel-item"><img src="img/carrossel/04-area-cardio.webp" width="800" height="1000" class="d-block w-100" alt="Área de cardio com bicicletas e esteiras do studio." loading="lazy"></div>
-            <div class="carousel-item"><img src="img/carrossel/05-equipamentos-musculacao.webp" width="800" height="1000" class="d-block w-100" alt="Equipamentos de musculação em ambiente de treinamento personalizado." loading="lazy"></div>
-            <div class="carousel-item"><img src="img/carrossel/06-detalhe-bike-air.webp" width="800" height="1000" class="d-block w-100" alt="Detalhe de bicicleta air bike utilizada nos treinos do studio." loading="lazy"></div>
-            <div class="carousel-item"><img src="img/carrossel/07-ambiente-treino-personalizado.webp" width="800" height="1000" class="d-block w-100" alt="Ambiente interno do studio preparado para treino personalizado com poucos alunos por horário." loading="lazy"></div>
-            <div class="carousel-item"><img src="img/carrossel/08-espaco-studio-juliana-alves.webp" width="800" height="1000" class="d-block w-100" alt="Espaço interno do Juliana Alves Concept com equipamentos de musculação e iluminação moderna." loading="lazy"></div>
+          <div class="carousel-navigation">
+            <button class="gallery-arrow" type="button" data-carousel-prev aria-label="Foto anterior">←</button>
+            <div class="carousel-indicators" role="group" aria-label="Escolher foto">
+              <button type="button" data-carousel-to="0" aria-label="Mostrar foto 1" aria-current="true"></button>
+              <button type="button" data-carousel-to="1" aria-label="Mostrar foto 2"></button>
+              <button type="button" data-carousel-to="2" aria-label="Mostrar foto 3"></button>
+              <button type="button" data-carousel-to="3" aria-label="Mostrar foto 4"></button>
+              <button type="button" data-carousel-to="4" aria-label="Mostrar foto 5"></button>
+              <button type="button" data-carousel-to="5" aria-label="Mostrar foto 6"></button>
+              <button type="button" data-carousel-to="6" aria-label="Mostrar foto 7"></button>
+              <button type="button" data-carousel-to="7" aria-label="Mostrar foto 8"></button>
+            </div>
+            <button class="gallery-arrow" type="button" data-carousel-next aria-label="Próxima foto">→</button>
           </div>
-          <button class="carousel-control-prev" type="button" data-bs-target="#studio-carousel" data-bs-slide="prev" aria-label="Foto anterior"><span class="carousel-control-prev-icon" aria-hidden="true"></span></button>
-          <button class="carousel-control-next" type="button" data-bs-target="#studio-carousel" data-bs-slide="next" aria-label="Próxima foto"><span class="carousel-control-next-icon" aria-hidden="true"></span></button>
+          <p class="visually-hidden" aria-live="polite" data-carousel-status>Foto 1 de 8</p>
         </div>
       </div>
     </section>
@@ -320,6 +327,5 @@
     </div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEh0B1Gzo9y5Bp9mYanr8Bu" crossorigin="anonymous" defer></script>
 </body>
 </html>
