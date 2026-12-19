@@ -1,34 +1,32 @@
-# Juliana Alves Concept
+# Juliana Alves Concept — Landing page da campanha
 
-Landing page do studio de treino personalizado em Ribeirão Preto, construída com HTML semântico, Bootstrap 5.3 via CDN e CSS organizado por responsabilidade.
+Landing page institucional e de campanha para o **Juliana Alves Concept — Studio de Personal & Estética Avançada**, em Ribeirão Preto/SP. O projeto foi criado sob medida para apresentar os serviços do studio e direcionar interessados ao grupo oficial de WhatsApp.
 
-## Conteúdo da página
+## Sobre a página
 
-A página apresenta o Juliana Alves Concept e o treinamento personalizado de musculação oferecido no Jardim Anhanguera, em Ribeirão Preto. O conteúdo destaca sessões objetivas de 30 minutos, atendimento agendado, no máximo dois alunos por horário e avaliação física a cada três meses.
+A página divulga a frase principal **“Em 2027, experimente treinar de um jeito diferente.”** e apresenta:
 
-As seções do HTML seguem esta ordem:
+- Treinamento personalizado de musculação com sessões de 30 minutos, metodologia própria, horário agendado e até dois alunos por horário.
+- Aula experimental sem custo para quem entrar no grupo de WhatsApp. Fora do grupo, a aula custa R$ 50,00, abatidos se a pessoa fechar.
+- Avaliação física a cada três meses.
+- Convênios Gympass, TotalPass e Real Hub, com orientação para consultar categorias e condições no grupo.
+- Endereço e horários de atendimento, mapa, fotos do studio e perguntas frequentes.
 
-1. **Apresentação:** chamada da campanha, descrição do treino e CTA.
-2. **Diferenciais:** duração das sessões, limite de alunos, acompanhamento, agendamento, avaliação física e ambiente.
-3. **Como começar:** entrar no grupo, tirar dúvidas e agendar.
-4. **Conheça o studio:** carrossel com oito fotos reais e textos alternativos.
-5. **Para quem é:** pessoas que valorizam qualidade, praticidade e atenção profissional.
-6. **Convênios selecionados:** informa que as categorias devem ser consultadas.
-7. **Localização e horários:** endereço no Jardim Anhanguera, horários de funcionamento e mapa interativo do Google Maps.
-8. **Perguntas frequentes:** respostas sobre treinos, agendamento, avaliação, convênios, endereço e horários.
-9. **Chamada final e rodapé:** reforçam o próximo passo e repetem informações práticas.
+## Acesso ao repositório e atualizações
 
-## SEO e recursos incluídos
+Este repositório permite que o cliente consulte o projeto, leia o histórico de alterações e baixe uma cópia do código-fonte. A página é um trabalho exclusivo, desenvolvido para um cliente e uma campanha de vendas na internet; o repositório não representa uma autorização para reutilizar o material em outros projetos.
 
-- `title`, meta description, meta keywords, canonical e metadados Open Graph/Twitter.
-- Dados estruturados `FAQPage` em JSON-LD, correspondentes às perguntas visíveis.
-- Hierarquia semântica de títulos, navegação por âncoras e layout responsivo com Bootstrap.
-- Imagens WebP com dimensões declaradas, texto alternativo e carregamento tardio no carrossel.
-- Pixel da Meta configurado para registrar `PageView`.
+**Não redistribua, publique como modelo, revenda, copie ou adapte este código, textos, identidade visual e materiais para terceiros sem autorização prévia por escrito dos titulares dos direitos.** O acesso para consulta e download destina-se ao cliente. A disponibilidade do repositório não concede uma licença ampla de uso ou redistribuição.
 
-O link do grupo de WhatsApp ainda precisa ser configurado: os CTAs relacionados levam à seção final da página, que informa essa pendência. Antes da publicação, confirme também se a URL absoluta de `og:image` corresponde ao caminho público da foto no domínio.
+Consulte o histórico de commits do repositório para acompanhar as atualizações. Para obter a versão mais recente, sincronize ou baixe novamente os arquivos do repositório. Alterações futuras na campanha, nos dados comerciais ou no destino da página devem ser registradas no histórico para facilitar a revisão.
 
-## Estrutura em uso
+## Tecnologias e estrutura
+
+- HTML semântico em `index.html`.
+- Bootstrap 5.3 carregado por CDN e estilos próprios organizados em `css/`.
+- JavaScript local em `js/` para navegação mobile, carrossel e interações da página.
+- Fotos e logotipo locais em formato WebP, dentro de `img/`.
+- Metadados de SEO, Open Graph e Twitter, canonical, dados estruturados FAQ em JSON-LD e Pixel da Meta.
 
 ```text
 .
@@ -44,9 +42,17 @@ O link do grupo de WhatsApp ainda precisa ser configurado: os CTAs relacionados 
 │   └── logo/
 └── js/
     ├── carousel.js
+    ├── forms.js
     ├── main.js
-    └── navigation.js
+    ├── navigation.js
+    └── whatsapp.js
 ```
 
-As fotos e a logo são arquivos locais em WebP. O CSS do Bootstrap é carregado pelo CDN, portanto a página precisa de conexão à internet para carregar os estilos da biblioteca. O menu mobile e o carrossel usam scripts locais.
+O Bootstrap é servido pelo CDN, então sua folha de estilos depende de conexão com a internet. Os caminhos de CSS, JavaScript e imagens usados pela página são relativos ao projeto.
 
+## Observações para manutenção
+
+- Os botões de chamada direcionam para o grupo de WhatsApp configurado em `index.html`.
+- O canonical e os metadados de compartilhamento apontam para `https://studiojulianaalves.smallbio.com.br`.
+- Antes de atualizar informações comerciais ou divulgar uma nova campanha, confirme os textos e links com o cliente e revise os metadados, o JSON-LD e os destinos dos CTAs.
+- O Pixel da Meta e a medição dos cliques fazem parte das integrações da campanha. Preserve-os ao editar a página, salvo quando uma alteração for solicitada e aprovada.
